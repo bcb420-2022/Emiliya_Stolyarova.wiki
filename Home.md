@@ -1,4 +1,4 @@
-My name is Emiliya Stolyarova, and I am a third year Biochemistry Specialist student.
+Welcome to my Student Wiki. My name is Emiliya Stolyarova, and I am a third year Biochemistry Specialist student.
 
 Email: emiliya.stolyarova@mail.utoronto.ca
 
