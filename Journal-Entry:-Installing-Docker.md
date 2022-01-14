@@ -10,3 +10,6 @@ I opened RStudio in my browser using the username and password. I created a new 
 
 ### Conclusions
 I have now set up Docker, which I will use for the completion of future assignments.
+
+### References
+Steipe, B. & Isserlin, R. (2020). Chapter 2 Installing R and RStudio. R - Basics. https://bcb420-2022.github.io/R_basics/r-install.html
