@@ -1,5 +1,3 @@
-Welcome to the Emiliya_Stolyarova wiki!
-
 My name is Emiliya Stolyarova, and I am a third year Biochemistry Specialist student.
 
 Email: emiliya.stolyarova@mail.utoronto.ca
