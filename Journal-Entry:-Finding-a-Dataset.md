@@ -5,5 +5,5 @@ Started: January 28, 2022. Completed: .
 ### Progress
 I have installed the GEOmetadb package and the GEOmetadb.sqlite file.
 
-### Refferences:
+### References
 Zhu, Y., Davis, S., Stephens, R., Meltzer, P. S., & Chen, Y. (2008). GEOmetadb: powerful alternative search engine for the Gene Expression Omnibus. _Bioinformatics (Oxford, England)_, _24_(23), 2798–2800. https://doi.org/10.1093/bioinformatics/btn520
