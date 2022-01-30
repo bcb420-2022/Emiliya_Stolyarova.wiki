@@ -1,4 +1,4 @@
-Started: January 12, 2022. Completed:
+Started: January 12, 2022. Completed: January 25, 2022.
 
 **Objective**: Refresh knowledge of R and prepare for the upcoming quiz.
 
