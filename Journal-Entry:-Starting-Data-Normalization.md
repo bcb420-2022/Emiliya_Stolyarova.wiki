@@ -1,5 +1,5 @@
+Started: . Completed: .
 
-
-Objective: 
+**Objective:** 
 
 ### Progress
