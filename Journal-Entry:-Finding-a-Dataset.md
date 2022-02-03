@@ -15,6 +15,8 @@ I have posted my chosen dataset on the assignment 1 sign up page, and my dataset
 In RStudio, when using `head()`, the dataset shows 4 rows of controls and 5 rows of vectors and a row with gene IDs. The values  in the dataset seem to range from 0 to 2.
 Using `max()` to check the maximum value of a column in the dataset, the output is significantly higher than 2, which indicates that the dataset has a range of values larger than that shown with `head()`.
 
+### Conclusions
+I am now able to start data normalization with the dataset I have chosen.
 
 ### References
 Huangyang, P., Li, F., Lee, P., Nissim, I., Weljie, A. M., Mancuso, A., Li, B., Keith, B., Yoon, S. S., & Simon, M. C. (2020). Fructose-1,6-Bisphosphatase 2 Inhibits Sarcoma Progression by Restraining Mitochondrial Biogenesis. Cell metabolism, 31(1), 174–188.e7. https://doi.org/10.1016/j.cmet.2019.10.012
