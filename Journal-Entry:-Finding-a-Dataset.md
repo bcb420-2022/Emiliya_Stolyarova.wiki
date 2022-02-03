@@ -17,4 +17,6 @@ Using `max()` to check the maximum value of a column in the dataset, the output 
 
 
 ### References
+Huangyang, P., Li, F., Lee, P., Nissim, I., Weljie, A. M., Mancuso, A., Li, B., Keith, B., Yoon, S. S., & Simon, M. C. (2020). Fructose-1,6-Bisphosphatase 2 Inhibits Sarcoma Progression by Restraining Mitochondrial Biogenesis. Cell metabolism, 31(1), 174–188.e7. https://doi.org/10.1016/j.cmet.2019.10.012
+
 Zhu, Y., Davis, S., Stephens, R., Meltzer, P. S., & Chen, Y. (2008). GEOmetadb: powerful alternative search engine for the Gene Expression Omnibus. _Bioinformatics (Oxford, England)_, _24_(23), 2798–2800. https://doi.org/10.1093/bioinformatics/btn520
