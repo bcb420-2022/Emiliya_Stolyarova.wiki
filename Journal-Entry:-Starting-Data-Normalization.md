@@ -1,11 +1,14 @@
 Started: February 6, 2022. Completed: .
 
-**Objective:** 
+**Objective:** Normalize the data in the dataset I have chosen.
 
 ### Progress
+#### Starting Data Normalization
 When counting the occurrences of individual genes in my chosen database, it seems that each GeneID appears only once. Since there does not seem to be duplicates, I need to find out whether it is necessary to filter out any genes from the database. 
 
 Another issue I have encountered is that there are different number of sets of controls and cells expressing the protein of interest. The paper associated with the dataset indicates that there are five controls which have been treated with the vector, and four sets of cells expressing FBP2 (Huangyang et al., 2020).
+
+When applying normalization, I noticed that the data which I have put in a boxplot showed very little change after the normalization was applied. 
 
 ### References
 Huangyang, P., Li, F., Lee, P., Nissim, I., Weljie, A. M., Mancuso, A., Li, B., Keith, B., Yoon, S. S., & Simon, M. C. (2020). Fructose-1,6-Bisphosphatase 2 Inhibits Sarcoma Progression by Restraining Mitochondrial Biogenesis. Cell metabolism, 31(1), 174–188.e7. https://doi.org/10.1016/j.cmet.2019.10.012
