@@ -6,7 +6,7 @@ Started: February 6, 2022. Completed: .
 #### Starting Data Normalization
 When counting the occurrences of individual genes in my chosen database, it seems that each GeneID appears only once. Since there does not seem to be duplicates, I need to find out whether it is necessary to filter out any genes from the database. 
 
-Another issue I have encountered is that there are different number of sets of controls and cells expressing the protein of interest. The paper associated with the dataset indicates that there are five controls which have been treated with the vector, and four sets of cells expressing FBP2 (Huangyang et al., 2020).
+Another issue I have encountered is that there are different number of sets of controls and cells expressing the protein of interest. The paper associated with the dataset indicates that there are five controls which have been treated with the vector, and four sets of cells expressing FBP2 (Huangyang et al., 2020). The paper shows little information on the reasoning for which the two groups have different sample numbers. We may perhaps assume that the researchers experienced complications with the protein expressing F2 group missing from the dataset and thus it has been excluded.
 
 When applying normalization, I noticed that the data which I have put in a boxplot showed very little change after the normalization was applied. 
 
