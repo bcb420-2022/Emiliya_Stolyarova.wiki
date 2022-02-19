@@ -10,5 +10,10 @@ Another issue I have encountered is that there are different number of sets of c
 
 When applying normalization, I noticed that the data which I have put in a boxplot showed very little change after the normalization was applied. 
 
+#### Identifier mapping
+HGNC is the abbreviation for the HUGO Gene Nomenclature Committee (Tweedie et al. 2021).
+
 ### References
 Huangyang, P., Li, F., Lee, P., Nissim, I., Weljie, A. M., Mancuso, A., Li, B., Keith, B., Yoon, S. S., & Simon, M. C. (2020). Fructose-1,6-Bisphosphatase 2 Inhibits Sarcoma Progression by Restraining Mitochondrial Biogenesis. Cell metabolism, 31(1), 174–188.e7. https://doi.org/10.1016/j.cmet.2019.10.012
+
+Tweedie, S., Braschi, B., Gray, K., Jones, T., Seal, R. L., Yates, B., & Bruford, E. A. (2021). Genenames.org: the HGNC and VGNC resources in 2021. Nucleic acids research, 49(D1), D939–D946. https://doi-org.myaccess.library.utoronto.ca/10.1093/nar/gkaa980
