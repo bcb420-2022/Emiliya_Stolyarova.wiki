@@ -2,6 +2,8 @@ Started: February 6, 2022. Completed: .
 
 **Objective:** Normalize the data in the dataset I have chosen.
 
+Previous Journal Entry: [Finding a Dataset](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Finding-a-Dataset)
+
 ### Progress
 #### Starting Data Normalization
 When counting the occurrences of individual genes in my chosen database, it seems that each GeneID appears only once. Since there does not seem to be duplicates, I need to find out whether it is necessary to filter out any genes from the database. 
