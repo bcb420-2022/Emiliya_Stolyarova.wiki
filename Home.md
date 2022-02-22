@@ -7,7 +7,7 @@ Email: emiliya.stolyarova@mail.utoronto.ca
 * [Installing Docker](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Installing-Docker)
 * [Studying R basics](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Studying-R-basics)
 * [Finding a Dataset](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Finding-a-Dataset)
-* [Starting Data Normalization](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Starting-Data-Normalization)
+* [Journal Entry: Assignment 1](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Assignment-1)
 
 
 
