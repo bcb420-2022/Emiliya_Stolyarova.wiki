@@ -1,4 +1,4 @@
-# Data set
+# MetaCyc
 
 **1.  What sort of data is it? What sort of information does it offer us?**
 
