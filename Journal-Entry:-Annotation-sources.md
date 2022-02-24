@@ -17,7 +17,7 @@ MetaCyc does get updated. The MetaCyc website provides a [release history](https
 
 **4.  Where can I find this data? (link to the download web address or ftp site or publication where it can be found)**
 
-
+The data can be accessed on the MetaCyc [webpage](https://www.metacyc.org/). A license must be obtained in order to download the data files. Instructions on how to obtain a license can be found [here](https://biocyc.org/download.shtml).
 
 
 **5.  How is the data formatted and released? Does it exist in some sort of standard file format?**
