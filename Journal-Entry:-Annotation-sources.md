@@ -7,7 +7,7 @@
 
 **2.  When and where was it published? Was it published?**
 
-
+The database was published originally published in the year 2000 in the journal Nucleic Acids Research along with the EcoCyc database (Karp et al., 2000). This publication was followed by a publication titled The MetaCyc Database in 2002 in the journal Nucleic Acids Research (Karp et al., 2002). The most recent publication was in 2020 (Caspi et al. 2020).
 
 
 **3.  Is this annotation set updated regularly or is it a static source?**
@@ -34,3 +34,7 @@ MetaCyc does get updated. The MetaCyc website provides a [release history](https
 Caspi, R., Billington, R., Keseler, I. M., Kothari, A., Krummenacker, M., Midford, P. E., Ong, W. K., Paley, S., Subhraveti, P., & Karp, P. D. (2020). The MetaCyc database of metabolic pathways and enzymes - a 2019 update. Nucleic acids research, 48(D1), D445–D453. https://doi.org/10.1093/nar/gkz862
 
 Caspi, R., Altman, T., Billington, R., Dreher, K., Foerster, H., Fulcher, C. A., Holland, T. A., Keseler, I. M., Kothari, A., Kubo, A., Krummenacker, M., Latendresse, M., Mueller, L. A., Ong, Q., Paley, S., Subhraveti, P., Weaver, D. S., Weerasinghe, D., Zhang, P., & Karp, P. D. (2014). The MetaCyc database of metabolic pathways and enzymes and the BioCyc collection of Pathway/Genome Databases. Nucleic acids research, 42(Database issue), D459–D471. https://doi.org/10.1093/nar/gkt1103
+
+Karp, P. D., Riley, M., Paley, S. M., & Pellegrini-Toole, A. (2002). The MetaCyc Database. Nucleic acids research, 30(1), 59–61. https://doi.org/10.1093/nar/30.1.59
+
+Karp, P. D., Riley, M., Saier, M., Paulsen, I. T., Paley, S. M., & Pellegrini-Toole, A. (2000). The EcoCyc and MetaCyc databases. Nucleic acids research, 28(1), 56–59. https://doi.org/10.1093/nar/28.1.56
