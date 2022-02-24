@@ -2,18 +2,33 @@
 
 **1.  What sort of data is it? What sort of information does it offer us?**
 
-
+[MetaCyc](https://metacyc.org/) is a database which provides information on metabolic pathways.
 
 
 **2.  When and where was it published? Was it published?**
 
+
+
+
 **3.  Is this annotation set updated regularly or is it a static source?**
+
+MetaCyc does get updated. The MetaCyc website provides a [release history](https://metacyc.org/metacyc/release-notes.shtml) which indicates that the current latest version is version 25.5 which was released in December of 2021.
+
 
 **4.  Where can I find this data? (link to the download web address or ftp site or publication where it can be found)**
 
+
+
+
 **5.  How is the data formatted and released? Does it exist in some sort of standard file format?**
 
+
+
+
 **6.  What identifiers are associated with these annotations?**
+
+
+
 
 ## References:
 Caspi, R., Billington, R., Keseler, I. M., Kothari, A., Krummenacker, M., Midford, P. E., Ong, W. K., Paley, S., Subhraveti, P., & Karp, P. D. (2020). The MetaCyc database of metabolic pathways and enzymes - a 2019 update. Nucleic acids research, 48(D1), D445–D453. https://doi.org/10.1093/nar/gkz862
