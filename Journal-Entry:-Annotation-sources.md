@@ -2,7 +2,7 @@
 
 **1.  What sort of data is it? What sort of information does it offer us?**
 
-[MetaCyc](https://metacyc.org/) is a database which provides information on metabolic pathways.
+[MetaCyc](https://metacyc.org/) is a database which provides information on metabolic pathways. MetaCyc provides metabolic information on many organisms including humans (Caspi et al., 2014). Information on the reactions performed by an enzyme and their associated metabolic pathway along with a pathway diagram can be found in MetaCyc (Caspi et al. 2020).
 
 
 **2.  When and where was it published? Was it published?**
