@@ -27,7 +27,7 @@ The MetaCyc data is stored in a combination of several different file formats. N
 
 **6.  What identifiers are associated with these annotations?**
 
-
+MetaCyc provides several different identifiers on the entries on their website. Along with a MetaCyc and a UniProt ID, other identifiers are provided such as Ensembl and RefSeq IDs.
 
 
 ## References:
