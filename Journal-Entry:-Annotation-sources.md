@@ -22,7 +22,7 @@ The data can be accessed on the MetaCyc [webpage](https://www.metacyc.org/). A l
 
 **5.  How is the data formatted and released? Does it exist in some sort of standard file format?**
 
-
+The MetaCyc data is stored in a combination of several different file formats. Notably, the protein sequences and DNA sequences are stored as FASTA files, and pathway information is stored in BioPAX files in an OWL format. Other data is stored in a tabular format with a COL file extension or in a attribute-value format with a DAT file extension. A further description of all the file formats is provided [here](https://bioinformatics.ai.sri.com/ptools/flatfile-format.html).
 
 
 **6.  What identifiers are associated with these annotations?**
