@@ -1,4 +1,4 @@
-Started: March 5, 2022. 
+Started: March 5, 2022. Completed: March 5, 2022.
 
 **Objective**: Learn how to use G:Profiler (Raudvere et al., 2019) to analyze a list of genes.
 
