@@ -1,6 +1,6 @@
 Started: March 5, 2022. 
 
-**Objective**: Learn how to use G:Profiler to analyze a list of genes.
+**Objective**: Learn how to use G:Profiler (Raudvere et al., 2019) to analyze a list of genes.
 
 ### Top Terms
 The top terms returned in each data source are "immune system process" in Go biologoical process, "Immune System" in Reactome, and "TYROBP causal network in microglia" in Wiki pathways.
@@ -21,3 +21,4 @@ I believe that out of the ovarian  cancer expression subtypes, these genes repre
 
 ## References
 Cancer Genome Atlas Research Network (2011). Integrated genomic analyses of ovarian carcinoma. _Nature, 474_(7353), 609–615. https://doi.org/10.1038/nature10166
+Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). _Nucleic acids research, 47_(W1), W191–W198. https://doi-org.myaccess.library.utoronto.ca/10.1093/nar/gkz369
