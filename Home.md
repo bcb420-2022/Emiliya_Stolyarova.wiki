@@ -8,6 +8,7 @@ Email: emiliya.stolyarova@mail.utoronto.ca
 * [Studying R basics](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Studying-R-basics)
 * [Finding a Dataset](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Finding-a-Dataset)
 * [Journal Entry: Assignment 1](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Assignment-1)
+* [Homework: Annotation sources](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Annotation-sources)
 
 
 
