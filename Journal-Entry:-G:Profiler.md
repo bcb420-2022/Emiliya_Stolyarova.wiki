@@ -14,5 +14,8 @@ There are 424 genes returned in Go biologoical process, 331 genes returned in Re
 ### Limit the size of the returned genesets to between 5 and 200 genes in size.
 Changing the term size to a smaller size has resulted in a different top term in the Go biologoical proces and Reactome genesets. The top term is now "antigen processing and presentation" in Go biologoical process and "Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell" in Reactome.
 
+### Ovarian cancer expression subtype
+I believe that out of the ovarian  cancer expression subtypes, these genes represent the Immunoreactive subtype (Cancer Genome Atlas Research Network, 2011). I believe this since the top terms listed are associated with the immune system.
+
 ## References
 Cancer Genome Atlas Research Network (2011). Integrated genomic analyses of ovarian carcinoma. _Nature, 474_(7353), 609–615. https://doi.org/10.1038/nature10166
