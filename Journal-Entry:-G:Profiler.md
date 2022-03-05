@@ -18,7 +18,9 @@ Changing the term size to a smaller size has resulted in a different top term in
 I believe that out of the ovarian  cancer expression subtypes, these genes represent the Immunoreactive subtype (Cancer Genome Atlas Research Network, 2011). I believe this since the top terms listed are associated with the immune system.
 
 ### TFEC gene
+TFEC is indicated to be present in the terms titled "response to stimulus", "response to stress", "cellular response to stimulus", and "positive regulation of biological process" in the Go biologoical process geneset.
 
 ## References
 Cancer Genome Atlas Research Network (2011). Integrated genomic analyses of ovarian carcinoma. _Nature, 474_(7353), 609–615. https://doi.org/10.1038/nature10166
+
 Raudvere, U., Kolberg, L., Kuzmin, I., Arak, T., Adler, P., Peterson, H., & Vilo, J. (2019). g:Profiler: a web server for functional enrichment analysis and conversions of gene lists (2019 update). _Nucleic acids research, 47_(W1), W191–W198. https://doi-org.myaccess.library.utoronto.ca/10.1093/nar/gkz369
