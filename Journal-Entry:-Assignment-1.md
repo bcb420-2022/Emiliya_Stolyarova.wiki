@@ -1,4 +1,4 @@
-Started: February 6, 2022. Completed: .
+Started: February 6, 2022. Completed: February 22, 2022.
 
 **Objective:** Normalize the data in the dataset I have chosen.
 
