@@ -12,3 +12,5 @@ One of the sample groups is missing from the dataset which causes some difficult
 
 #### Correction and multiple hypothesis testing 
 The method used with the edgeR package appears to use FDR for multiple hypothesis testing. The [R Documentation for p.adjust {stats}](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/p.adjust.html) suggests that FDR is another name for the Benjamni - hochberg method.
+
+#### Heatmap
