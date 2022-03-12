@@ -14,6 +14,7 @@ One of the sample groups is missing from the dataset which causes some difficult
 The method used with the edgeR package appears to use FDR for multiple hypothesis testing. The [R Documentation for p.adjust {stats}](https://stat.ethz.ch/R-manual/R-devel/library/stats/html/p.adjust.html) suggests that FDR is another name for the Benjamni - hochberg method.
 
 #### Heatmap
+The heatmap without row normalization results in the of majority of values indicated in blue indicating a large amount of low values. Row normalization creates a significantly more even distribution of colours in the heatmap.
 
 #### Annotation source
 I would like to use annotation data from the [Human Phenotype Ontology](https://hpo.jax.org/app/). I wanted to use the HPOSim R package for the enrichment analysis but it has been archived on CRAN (Deng et al., 2015). I believe that it is better to use a package which has not been archived for my analysis.
