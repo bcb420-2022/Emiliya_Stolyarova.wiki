@@ -19,5 +19,8 @@ The heatmap without row normalization results in the of majority of values indic
 #### Annotation source
 I would like to use annotation data from the [Human Phenotype Ontology](https://hpo.jax.org/app/). I wanted to use the HPOSim R package for the enrichment analysis but it has been archived on CRAN (Deng et al., 2015). I believe that it is better to use a package which has not been archived for my analysis.
 
+I was able access HPO data through the gprofiler2 package. This data was not ideal to interpret.
+
 ### References
 Deng, Y., Gao, L., Wang, B., & Guo, X. (2015). HPOSim: an R package for phenotypic similarity measure and enrichment analysis based on the human phenotype ontology. _PloS one, 10_(2), e0115692. https://doi.org/10.1371/journal.pone.0115692
+
