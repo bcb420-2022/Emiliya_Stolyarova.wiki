@@ -1,7 +1,7 @@
-Started: March 5 2022.
+Started: March 5 2022. Completed: March 15, 2022.
 
 ## Progress
-I have loaded the normalized data that I have obtained during Assignment 1.
+I have loaded the normalized data that I have obtained during Assignment 1. I have tried to source the assignment 1 rmd file as a child document within the assignment 2 file, however this did not appear to work. Therefore, I decided to check in the normalized data as a text file.
 
 ### Differential Expression
 
@@ -16,11 +16,19 @@ The method used with the edgeR package appears to use FDR for multiple hypothesi
 #### Heatmap
 The heatmap without row normalization results in the of majority of values indicated in blue indicating a large amount of low values. Row normalization creates a significantly more even distribution of colours in the heatmap.
 
+### Over-representation analysis
+
 #### Annotation source
 I would like to use annotation data from the [Human Phenotype Ontology](https://hpo.jax.org/app/). I wanted to use the HPOSim R package for the enrichment analysis but it has been archived on CRAN (Deng et al., 2015). I believe that it is better to use a package which has not been archived for my analysis.
 
-I was able access HPO data through the gprofiler2 package. This data was not ideal to interpret.
+I was able access HPO data through the gprofiler2 package (Kolberg et al., 2020). The top terms were hard to interpret in the context of stopping cancer progression with protein expression. It would be better to analyze terms which relate to the molecular processes behind cancer rather than phenotypes. I have therefore decided to use Reactome instead (Gillespie et al., 2021).
+
+The original research article appears to use GSEA with MsigDB (Huangyang et al., 2020).
 
 ### References
 Deng, Y., Gao, L., Wang, B., & Guo, X. (2015). HPOSim: an R package for phenotypic similarity measure and enrichment analysis based on the human phenotype ontology. _PloS one, 10_(2), e0115692. https://doi.org/10.1371/journal.pone.0115692
+
+Huangyang, P., Li, F., Lee, P., Nissim, I., Weljie, A. M., Mancuso, A., Li, B., Keith, B., Yoon, S. S., & Simon, M. C. (2020). Fructose-1,6-bisphosphatase 2 inhibits sarcoma progression by restraining mitochondrial biogenesis. Cell Metabolism, 31(1), 174–188.e7. https://doi.org/https://doi.org/10.1016/j.cmet.2019.10.012
+
+Kolberg, L., Raudvere, U., Kuzmin, I., Vilo, J., & Peterson, H. (2020). gprofiler2– an r package for gene list functional enrichment analysis and namespace conversion toolset g:profiler. F1000Research, 9 (ELIXIR)(709).
 
