@@ -1,5 +1,9 @@
 Started: March 5 2022. Completed: March 15, 2022.
 
+[A2 R Notebook](https://github.com/bcb420-2022/Emiliya_Stolyarova/blob/main/A2_EmiliyaStolyarova.Rmd)
+
+[A2 html file](https://github.com/bcb420-2022/Emiliya_Stolyarova/blob/main/A2_EmiliyaStolyarova.html)
+
 ## Progress
 I have loaded the normalized data that I have obtained during Assignment 1. I have tried to source the assignment 1 rmd file as a child document within the assignment 2 file, however this did not appear to work. Therefore, I decided to check in the normalized data as a text file.
 
