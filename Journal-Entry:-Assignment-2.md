@@ -25,6 +25,10 @@ I was able access HPO data through the gprofiler2 package (Kolberg et al., 2020)
 
 The original research article appears to use GSEA with MsigDB (Huangyang et al., 2020).
 
+## Final Submission
+[A2 rmd file](https://github.com/bcb420-2022/Emiliya_Stolyarova/blob/main/A2_EmiliyaStolyarova.Rmd)
+[A2 html file](https://github.com/bcb420-2022/Emiliya_Stolyarova/blob/main/A2_EmiliyaStolyarova.html)
+
 ### References
 Deng, Y., Gao, L., Wang, B., & Guo, X. (2015). HPOSim: an R package for phenotypic similarity measure and enrichment analysis based on the human phenotype ontology. _PloS one, 10_(2), e0115692. https://doi.org/10.1371/journal.pone.0115692
 
