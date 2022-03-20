@@ -5,7 +5,7 @@ When retreiving genesets from the baderlab geneset collection using RStudio, I m
 
 ### Explain the reasons for using each of the above parameters.
 
-The file studied is a ranked list of genes of the mesenchymal and immunoreactive subtypes. The parameters are set to include GO biological process annotations, but to exclude electronic annotations. The geneset size is set from 15 to 200. Having the maximum be set to 200 allows for finding resulting pathways which are smaller in size and are thus more relevant towards the genes of interest. The minimum is set to 15 to exclude genesets which are too small and would not be very biologically relevant.
+The file studied is a ranked list of genes of the mesenchymal and immunoreactive subtypes. The parameters are set to include GO biological process annotations, but to exclude electronic annotations. The geneset size is set from 15 to 200. Having the maximum be set to 200 allows for finding resulting pathways which are smaller in size and are thus more relevant towards the genes of interest. The minimum is set to 15 to exclude genesets which are too small and would not be very biologically relevant. The gene set permutation paramater needs to specified in order to analyze the ranked list.
 
 ### Top gene set returned for the Mesenchymal sub type
 
