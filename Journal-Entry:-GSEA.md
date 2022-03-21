@@ -9,7 +9,11 @@ The file studied is a ranked list of genes of the mesenchymal and immunoreactive
 
 ### Top gene set returned for the Mesenchymal sub type
 
-
+The top geneset returned for the Mesenchymal sub type can be found in the enrichment results of the genes with positive scores. The name of the top geneset is "HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION%MSIGDB_C2%HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION".  
+pvalue: 0.0  
+ES: 0.8635254  
+NES: 2.5625956  
+FDR: 0.0  
 
 ### Top gene set returned for the Immunoreactive subtype
 
