@@ -1,7 +1,7 @@
 Started: March 19, 2022. Completed: 
 
 I have tried to run the docker image including GSEA, however I received an error when trying to do so. 
-When retreiving genesets from the baderlab geneset collection using RStudio, I made sure to specify the date of the release to be March 01, 2021.
+When retreiving genesets from the baderlab geneset collection using RStudio, I made sure to specify the date of the release to be March 01, 2021. For this analysis, I have used the GSEA Software for Windows (Mootha et al., 2003)(Subramanian et al., 2005).
 
 ### Explain the reasons for using each of the above parameters.
 
