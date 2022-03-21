@@ -14,6 +14,8 @@ pvalue: 0.0
 ES: 0.8635254  
 NES: 2.5625956  
 FDR: 0.0  
+There are genes 57% of Mesenchymal sub type genes from the gene list in its leading edge.  
+The top gene of this geneset is FBN1.
 
 ### Top gene set returned for the Immunoreactive subtype
 
