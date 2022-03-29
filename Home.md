@@ -12,6 +12,7 @@ Email: emiliya.stolyarova@mail.utoronto.ca
 * [Homework: G:Profiler](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-G:Profiler)
 * [Journal Entry: Assignment 2](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Assignment-2)
 * [Homework: GSEA](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-GSEA)
+* [Journal Entry: Assignment 3](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-Assignment-3)
 
 
 
