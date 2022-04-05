@@ -7,3 +7,4 @@ For the GSEA homework completed previously, I downloaded the GSEA GUI. For this 
 
 #### Cytoscape
 At an FDR threshold value of 0.01 or less, only genesets for negatively regulated genes are displayed. Therefore FBP2, which has been experimentally upregulated, is not found in the enrichment map.
+ The Node table and the edge table have been dowloaded to see how many nodes and edges there are in the enrichment map.
