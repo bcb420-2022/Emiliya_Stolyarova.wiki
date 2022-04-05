@@ -8,3 +8,8 @@ For the GSEA homework completed previously, I downloaded the GSEA GUI. For this 
 #### Cytoscape
 At an FDR threshold value of 0.01 or less, only genesets for negatively regulated genes are displayed. Therefore FBP2, which has been experimentally upregulated, is not found in the enrichment map.
  The Node table and the edge table have been dowloaded to see how many nodes and edges there are in the enrichment map.
+
+### References
+Mootha, V. K., Lindgren, C. M., Eriksson, K.-F., Subramanian, A., Sihag, S., Lehar, J., Puigserver, P., Carlsson, E., Ridderstråle, M., Laurila, E., & others. (2003). PGC-1α-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes. Nature Genetics, 34(3), 267–273.
+
+Shannon, P., Markiel, A., Ozier, O., Baliga, N. S., Wang, J. T., Ramage, D., Amin, N., Schwikowski, B., & Ideker, T. (2003). Cytoscape: A software environment for integrated models of biomolecular interaction networks. Genome Research, 13(11), 2498–2504.
