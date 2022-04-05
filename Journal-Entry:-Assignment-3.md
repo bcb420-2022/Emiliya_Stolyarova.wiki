@@ -9,6 +9,9 @@ For the GSEA homework completed previously, I downloaded the GSEA GUI. For this 
 At an FDR threshold value of 0.01 or less, only genesets for negatively regulated genes are displayed. Therefore FBP2, which has been experimentally upregulated, is not found in the enrichment map.
  The Node table and the edge table have been dowloaded to see how many nodes and edges there are in the enrichment map.
 
+#### Dark Matter
+Interestingly, gene ranks can equally be used to determine whether a gene has significant expression since they are derived from the p value.
+
 ### References
 Mootha, V. K., Lindgren, C. M., Eriksson, K.-F., Subramanian, A., Sihag, S., Lehar, J., Puigserver, P., Carlsson, E., Ridderstråle, M., Laurila, E., & others. (2003). PGC-1α-responsive genes involved in oxidative phosphorylation are coordinately downregulated in human diabetes. Nature Genetics, 34(3), 267–273.
 
