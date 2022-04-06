@@ -15,7 +15,7 @@ When collapsing the annotated enrichment map, it is important to change the pref
 The legends for the networks, which are found through the EnrichmentMap app (Merico et al., 2010), had to be manually put onto the generated PNG images through a photoediting application.
 
 #### Dark Matter
-Interestingly, gene ranks can equally be used to determine whether a gene has significant expression since they are derived from the p value.
+Interestingly, gene ranks can equally be used to determine whether a gene has significant expression since they are derived from the p value. If the significance threshold of the p value was 0.05, the expression -log(0.05) can be used to determine the significance of the ranks of genes. The heatmaps in Assignment 3 were created with the same methodology as the heatmap of the entire expression data in Assignment 2.
 
 ### References
 Huangyang, P., Li, F., Lee, P., Nissim, I., Weljie, A. M., Mancuso, A., Li, B., Keith, B., Yoon, S. S., & Simon, M. C. (2020). Fructose-1,6-bisphosphatase 2 inhibits sarcoma progression by restraining mitochondrial biogenesis. Cell Metabolism, 31(1), 174–188.e7. https://doi.org/https://doi.org/10.1016/j.cmet.2019.10.012
