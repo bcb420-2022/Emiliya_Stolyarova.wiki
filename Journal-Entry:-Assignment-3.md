@@ -1,4 +1,7 @@
-Started: March 26, 2022. Completed: April 5, 2022.
+Started: March 26, 2022. Completed: April 6, 2022.
+
+[A3_EmiliyaStolyarova.Rmd](https://github.com/bcb420-2022/Emiliya_Stolyarova/blob/main/A3_EmiliyaStolyarova.Rmd)
+[A3_EmiliyaStolyarova.html](https://github.com/bcb420-2022/Emiliya_Stolyarova/blob/main/A3_EmiliyaStolyarova.zip)
 
 ### Progress
 
