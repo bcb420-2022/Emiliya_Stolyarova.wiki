@@ -3,7 +3,7 @@ Started: March 26, 2022. Completed: April 5, 2022.
 ### Progress
 
 #### GSEA
-For the [GSEA homework](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-GSEA) completed previously, I downloaded the GSEA GUI. For this assignment, I was able to figure out how to open the docker image including GSEA which I will be using. At first, I had trouble creating the command which would perform the GSEA preranked analysis. Most of my errors came from the format of my ranked gene list file. I had to Remove the genes which had a blank hgnc symbol and which had a NA gene symbol. I also had to change the file format from .txt to .rnk.
+For the [GSEA homework](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/Journal-Entry:-GSEA) completed previously, I downloaded the GSEA GUI (Mootha et al., 2003; Subramanian et al., 2005). For this assignment, I was able to figure out how to open the docker image including GSEA, version 4.1.0, which I will be using. At first, I had trouble creating the command which would perform the GSEA preranked analysis. Most of my errors came from the format of my ranked gene list file. I had to Remove the genes which had a blank hgnc symbol and which had a NA gene symbol. I also had to change the file format from .txt to .rnk. In the end, I was able to complete this GSEA analysis on my ranked gene list using the docker image.
 
 #### Cytoscape
 At an FDR threshold value of 0.01 or less, only genesets for negatively regulated genes are displayed. Therefore FBP2, which has been experimentally upregulated, is not found in the enrichment map.
