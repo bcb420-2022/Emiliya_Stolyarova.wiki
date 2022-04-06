@@ -8,6 +8,7 @@ For the [GSEA homework](https://github.com/bcb420-2022/Emiliya_Stolyarova/wiki/J
 #### Cytoscape
 For the data I am using (Huangyang et al., 2020), at an FDR threshold value of 0.01 or less, only genesets for negatively regulated genes are displayed. Therefore FBP2, which has been experimentally upregulated, is not found in the enrichment map. The FDR threshold has been increased to 0.05, which introduced two red nodes of upregulated genes, but they do not contain FBP2. This most likely indicates that the downregulation of genes caused by FBP2 is more significant that the experimental induced expression of FBP2 in the cells.  
 The Node table and the edge table have been downloaded as csv files to see how many nodes and edges there are in the enrichment map.  
+When collapsing the annotated enrichment map, it is important to change the preferences to "Enable attribute aggregation’’. If this preference is not changed, 
 The legends for the networks, which are found through the EnrichmentMap app (Merico et al., 2010), had to be manually put onto the generated PNG images through a photoediting application.
 
 #### Dark Matter
